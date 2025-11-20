@@ -8,9 +8,11 @@ Requires:
 
 Python 3
 
-pipenv. If you don't have pipenv, install it: 
+pipenv. How to install:
 `pip3 install --user pipenv`
-On Windows, you might want to add pipenv to your path, see https://www.jetbrains.com/help/pycharm/pipenv.html
+On MacOS, with Homebrew installed, pipenv can also be installed with:
+`brew install pipenv`
+On Windows, it helps to add pipenv to your path, see https://www.jetbrains.com/help/pycharm/pipenv.html
 
 Use pipenv to install the dependencies:
 `pipenv install`
